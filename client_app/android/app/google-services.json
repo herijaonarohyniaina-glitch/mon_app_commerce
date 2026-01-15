@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "463051683386",
+    "project_id": "myecommerce-dafa5",
+    "storage_bucket": "myecommerce-dafa5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463051683386:android:25922cf6a1ef7cc6f22703",
+        "android_client_info": {
+          "package_name": "com.example.client_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmXZYJ4cZD66zBGLIUV-T42AU0Yv3eOnk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463051683386:android:f717b10b33a1f549f22703",
+        "android_client_info": {
+          "package_name": "com.example.mon_app_commerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmXZYJ4cZD66zBGLIUV-T42AU0Yv3eOnk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
